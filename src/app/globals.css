@@ -29,16 +29,21 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
   background: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-sans);
-  /* Inter's alternates: single-storey a off, open digits, a straight-legged
-     l so 1, l and I never get confused in phone numbers. */
   font-feature-settings: "cv11", "ss01", "ss03";
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-amber);
+  color: var(--color-ground);
 }
 
 /* One button shape everywhere: nearly square corners, a 2px outline and a

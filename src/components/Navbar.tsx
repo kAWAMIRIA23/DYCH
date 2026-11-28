@@ -49,14 +49,14 @@ export function Navbar() {
   return (
     <header
       ref={navRef}
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-200 ${
-        solid ? "border-b border-teal-line bg-teal" : "bg-transparent"
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${
+        solid ? "border-white/10 bg-ground/90 shadow-[0_12px_40px_rgba(0,0,0,.12)] backdrop-blur-xl" : "border-transparent bg-gradient-to-b from-ground/45 to-transparent"
       }`}
     >
-      <nav className="mx-auto flex h-18 max-w-7xl items-center gap-6 px-4 sm:px-6 lg:px-16" aria-label="Main">
-        <Link href="/" className="mr-auto flex items-center gap-2.5 text-cream">
-          <Image src="/images/dych-icon.png" alt="" width={36} height={36} className="rounded-full" />
-          <span className="font-display text-[18px] font-semibold tracking-tight">DYCH Technologies</span>
+      <nav className="mx-auto flex h-[76px] max-w-[1440px] items-center gap-6 px-6 sm:px-10 md:px-14 lg:px-20" aria-label="Main">
+        <Link href="/" className="mr-auto flex items-center gap-3 text-cream">
+          <Image src="/images/dych-icon.png" alt="" width={38} height={38} className="rounded-full ring-1 ring-white/15" />
+          <span className="font-display text-[17px] font-semibold tracking-[-.03em]">DYCH <span className="font-normal text-cream/65">Technologies</span></span>
         </Link>
 
         <ul className="hidden items-center gap-6 lg:flex">
